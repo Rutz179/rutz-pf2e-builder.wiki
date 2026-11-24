@@ -1,0 +1,1 @@
+[Install](https://github.com/Rutz179/rutz-pf2e-builder/releases/latest/download/module.json) · [Issues](https://github.com/Rutz179/rutz-pf2e-builder/issues) · [Discord](https://discord.gg/bB7Ca666Bv) · [Patreon](https://www.patreon.com/Rutz179)
